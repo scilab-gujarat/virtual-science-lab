@@ -1,50 +1,268 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-  <title>Heat Transfer – Virtual Science Lab</title>
-  <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Modes of Heat Transfer: Conduction, Convection &amp; Radiation (PHY-301) | Virtual Science Laboratory</title>
+  <meta name="description" content="Compare how thermal energy flows from hot bodies to cooler bodies across solids, liquids, gases, and empty space.">
+  <meta name="author" content="Nikhil Patel — Virtual Science Laboratory">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&family=Noto+Sans+Gujarati:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <!-- Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-TB4PL3FSNC"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-TB4PL3FSNC');
+  </script>
 </head>
 <body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="index.html" class="brand">
+        <span class="brand-mark"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 2v7.31L4.8 18.6A2 2 0 0 0 6.5 21.5h11a2 2 0 0 0 1.7-2.9L14 9.31V2"/><path d="M8.5 2h7"/><path d="M7 15h10"/></svg></span>
+        <span class="brand-text">
+          <span class="brand-title">Virtual Science Laboratory</span>
+          <span class="brand-sub">Standards 6–10 • School Science Portal</span>
+        </span>
+      </a>
+      <button type="button" class="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="primary-nav">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+      <nav aria-label="Primary navigation">
+        <ul id="primary-nav" class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="physics.html" class="active" aria-current="page">Physics</a></li>
+          <li><a href="chemistry.html">Chemistry</a></li>
+          <li><a href="biology.html">Biology</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="heat_transfer_gu.html" class="nav-lang" lang="gu"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="width:15px;height:15px"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg><span>ગુજરાતી</span></a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <nav class="breadcrumb-bar" aria-label="Breadcrumb">
+    <div class="container">
+      <ol class="breadcrumb">
+        <li><a href="index.html">Home</a></li><li><a href="physics.html">Physics Lab</a></li><li><a href="physics.html">Thermal Physics</a></li><li aria-current="page">PHY-301</li>
+      </ol>
+    </div>
+  </nav>
 
-<h1>Heat Transfer</h1>
+  <main id="main-content">
+    <section class="lab-header">
+      <div class="container">
+        <div class="lab-header-top">
+          <span class="lab-code">PHY-301</span>
+          <span class="tag tag--physics">Thermal Physics</span>
+          <span class="tag tag--neutral">Std 7–9</span>
+        </div>
+        <h1>Modes of Heat Transfer: Conduction, Convection &amp; Radiation</h1>
+        <p class="lab-subtitle">Compare how thermal energy flows from hot bodies to cooler bodies across solids, liquids, gases, and empty space.</p>
+        <div class="lab-header-actions">
+          <button type="button" class="btn btn--primary btn--sm" data-print-manual>
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg><span>Print Lab Worksheet</span>
+          </button>
+          <a href="heat_transfer_gu.html" class="btn btn--outline btn--sm" lang="gu"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="width:15px;height:15px"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg><span>ગુજરાતી આવૃત્તિ</span></a>
+          <a href="physics.html" class="btn btn--outline btn--sm">← Back to Physics Lab</a>
+        </div>
+      </div>
+    </section>
 
-<h3>Aim</h3>
-<p>To study heat transfer by conduction, convection and radiation.</p>
+    <div class="container lab-layout">
+      <aside class="lab-toc" aria-label="Manual Contents">
+        <div class="lab-toc-title">Manual Contents</div>
+        <ul>
+          <li><a href="#aim">01. Aim / Objective</a></li>
+          <li><a href="#outcomes">02. Learning Outcomes</a></li>
+          <li><a href="#apparatus">03. Apparatus & Requirements</a></li>
+          <li><a href="#theory">04. Theory & Scientific Principle</a></li>
+          <li><a href="#procedure">05. Procedure</a></li>
+          <li><a href="#simulation">06. Interactive Virtual Simulation</a></li>
+          <li><a href="#observation">07. Observation Table</a></li>
+          <li><a href="#result">08. Result & Conclusion</a></li>
+          <li><a href="#precautions">09. Safety Precautions</a></li>
+          <li><a href="#viva">10. Viva-Voce & Self-Check Questions</a></li>
+        </ul>
+      </aside>
 
-<h3>Theory</h3>
-<p>
-Heat is transferred from a hotter body to a colder body.
-There are three modes of heat transfer:
-<ul>
-  <li><b>Conduction</b> – through solids</li>
-  <li><b>Convection</b> – through liquids and gases</li>
-  <li><b>Radiation</b> – without any medium</li>
-</ul>
-</p>
+      <div>
+        <article class="lab-manual">
+          <section id="aim" class="manual-section">
+            <h2><span class="sec-num">01</span> Aim / Objective</h2>
+            <p>To study the flow of thermal energy between materials and distinguish conduction, convection, and radiation.</p>
+          </section>
 
-<h3>Requirements</h3>
-<p>PhET Simulation, computer/mobile, internet connection</p>
+          <section id="outcomes" class="manual-section">
+            <h2><span class="sec-num">02</span> Learning Outcomes</h2>
+            <ul>
+            <li>State the direction of spontaneous heat flow (higher temperature to lower temperature).</li>
+            <li>Distinguish conduction (solids), convection (fluids), and radiation (no medium needed).</li>
+            <li>Compare how quickly iron, brick, water, and olive oil change temperature when heated.</li>
+            </ul>
+          </section>
 
-<h3>Procedure</h3>
-<ol>
-  <li>Open the simulation.</li>
-  <li>Select heat source and material.</li>
-  <li>Observe temperature changes.</li>
-</ol>
+          <section id="apparatus" class="manual-section">
+            <h2><span class="sec-num">03</span> Apparatus & Requirements</h2>
+            <ul>
+            <li>Virtual heat/cool source pedestals</li>
+            <li>Virtual blocks: Iron, Brick; Virtual beakers: Water, Olive Oil</li>
+            <li>Virtual thermometers and Energy Symbols overlay</li>
+            </ul>
+          </section>
 
-<h3>Simulation</h3>
-<div style="width:100%; height:600px;">
-<iframe src="https://phet.colorado.edu/sims/html/energy-forms-and-changes/latest/energy-forms-and-changes_en.html"
-width="100%" height="100%" allowfullscreen></iframe>
-</div>
+          <section id="theory" class="manual-section">
+            <h2><span class="sec-num">04</span> Theory & Scientific Principle</h2>
+          <p>Thermal energy (heat) always flows spontaneously from a body at higher temperature to a body at lower temperature until thermal equilibrium is reached.</p>
+          <p>There are three modes of heat transfer: (1) <strong>Conduction</strong>, particle-to-particle transfer in solids (especially metals); (2) <strong>Convection</strong>, bulk circulation of heated fluids (liquids and gases); and (3) <strong>Radiation</strong>, transfer by electromagnetic waves requiring no medium (such as sunlight reaching Earth).</p>
+          <div class="formula-box">Direction of Heat Flow:  T(hot) ──[Thermal Energy]──▶ T(cold)   until   T₁ = T₂</div>
+          </section>
 
-<h3>Observation</h3>
-<p>Heat flows from hot object to cold object.</p>
+          <section id="procedure" class="manual-section">
+            <h2><span class="sec-num">05</span> Procedure</h2>
+            <ol>
+            <li>Open the simulation and select the <strong>Intro</strong> tab.</li>
+            <li>Turn on <strong>Energy Symbols</strong> and drag a thermometer onto each block/beaker.</li>
+            <li>Place <strong>Iron</strong> and <strong>Brick</strong> on the two heaters and heat them for equal time; note temperature rises.</li>
+            <li>Repeat by placing <strong>Water</strong> and <strong>Olive Oil</strong> on the heaters and observe thermal energy packets moving upward.</li>
+            <li>Place a hot iron block into cool water and watch heat flow until both thermometers show the same temperature.</li>
+            </ol>
+          </section>
 
-<h3>Result</h3>
-<p>Heat transfer occurs by conduction, convection and radiation.</p>
+          <section id="simulation" class="manual-section">
+            <h2><span class="sec-num">06</span> Interactive Virtual Simulation</h2>
+            <div class="sim-wrapper" id="sim-phy301">
+              <div class="sim-toolbar">
+                <span><strong>PhET Simulation:</strong> Energy Forms and Changes</span>
+                <div class="sim-toolbar-actions">
+                  <button type="button" class="btn btn--outline btn--sm" data-fullscreen-target="sim-phy301">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg><span>Fullscreen</span>
+                  </button>
+                  <a href="https://phet.colorado.edu/sims/html/energy-forms-and-changes/latest/energy-forms-and-changes_en.html" target="_blank" rel="noopener noreferrer" class="btn btn--outline btn--sm">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg><span>Open Direct</span>
+                  </a>
+                </div>
+              </div>
+              <div class="sim-frame-box">
+                <iframe
+                  src="https://phet.colorado.edu/sims/html/energy-forms-and-changes/latest/energy-forms-and-changes_en.html"
+                  title="Energy Forms and Changes — Interactive Simulation"
+                  loading="lazy"
+                  allowfullscreen>
+                </iframe>
+              </div>
+            </div>
+            <p class="sim-caption">Enable Energy Symbols to visualise thermal energy packets transferring between solids and liquids. (Source: PhET Interactive Simulations, University of Colorado Boulder.)</p>
+          </section>
 
-<a class="button" href="physics.html">⬅ Back</a>
+          <section id="observation" class="manual-section">
+            <h2><span class="sec-num">07</span> Observation Table</h2>
+            <div class="table-wrap">
+              <table class="obs-table">
+                <thead>
+                  <tr><th>Mode of Transfer</th><th>Medium Required</th><th>Mechanism</th><th>Everyday Example</th></tr>
+                </thead>
+                <tbody>
+                <tr><td>Conduction</td><td>Solids (direct contact)</td><td>Vibrating particles pass energy</td><td>Metal spoon warming in hot tea</td></tr>
+                <tr><td>Convection</td><td>Liquids & Gases</td><td>Warm fluid rises, cool sinks</td><td>Boiling water; sea & land breezes</td></tr>
+                <tr><td>Radiation</td><td>No medium required</td><td>Infrared electromagnetic waves</td><td>Heat from the Sun or a campfire</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
 
+          <section id="result" class="manual-section">
+            <h2><span class="sec-num">08</span> Result & Conclusion</h2>
+            <div class="callout">
+              <p><strong>Conclusion:</strong> Thermal energy always moves from hotter to cooler objects through conduction (solids), convection (fluids), and radiation (vacuum or transparent media), and stops when thermal equilibrium is reached.</p>
+            </div>
+          </section>
+
+          <section id="precautions" class="manual-section">
+            <h2><span class="sec-num">09</span> Safety Precautions</h2>
+            <div class="callout callout--safety">
+              <ul>
+              <li>In physical labs, use wooden or silicone tongs when handling heated metal blocks and glass beakers.</li>
+              <li>Keep flammable items away from open flames or electric hot plates.</li>
+              </ul>
+            </div>
+          </section>
+
+          <section id="viva" class="manual-section">
+            <h2><span class="sec-num">10</span> Viva-Voce & Self-Check Questions</h2>
+            <div class="viva-list">
+            <details class="viva-item">
+              <summary>Why do cooking utensils have metal bases and plastic handles?</summary>
+              <p>Metals are good thermal conductors (heat food evenly), while plastic or wood are insulators that protect hands.</p>
+            </details>
+            <details class="viva-item">
+              <summary>How does heat from the Sun reach Earth through empty space?</summary>
+              <p>By radiation—electromagnetic waves do not require a material medium to travel.</p>
+            </details>
+            <details class="viva-item">
+              <summary>Why does water take longer to heat up than iron of the same mass?</summary>
+              <p>Water has a much higher specific heat capacity than iron, so it absorbs more thermal energy per degree of temperature rise.</p>
+            </details>
+            </div>
+          </section>
+        </article>
+
+        <nav class="lab-pager" aria-label="Adjacent practicals">
+          <a href="railway_signal.html" class="pager-link">
+            <span class="pager-label">← Previous Practical</span>
+            <span class="pager-title">Electromagnetic Railway Signal System</span>
+          </a>
+<div></div>
+        </nav>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">Virtual Science Laboratory</div>
+          <p class="footer-desc">An open educational portal enabling school students (Standards 6–10) to perform structured virtual experiments in Physics, Chemistry, and Biology aligned with NCERT and GSEB curricula.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Laboratories</h4>
+          <ul>
+            <li><a href="physics.html">Physics Lab (English)</a></li>
+            <li><a href="physics_gu.html">Physics Lab (ગુજરાતી)</a></li>
+            <li><a href="chemistry.html">Chemistry Lab</a></li>
+            <li><a href="biology.html">Biology Lab</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Academic</h4>
+          <ul>
+            <li><a href="about.html">About & Curriculum</a></li>
+            <li><a href="about.html#methodology">Lab Report Format</a></li>
+            <li><a href="about.html#attribution">PhET Attribution</a></li>
+            <li><a href="https://phet.colorado.edu/" target="_blank" rel="noopener noreferrer">PhET Simulations ↗</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="mailto:nikhilpatel.9725@gmail.com?subject=Virtual%20Science%20Lab%20Inquiry">nikhilpatel.9725@gmail.com</a></li>
+            <li><a href="https://github.com/nikhilpatel9725-cyber/virtual-science-lab" target="_blank" rel="noopener noreferrer">GitHub Repository ↗</a></li>
+            <li><span class="text-muted">Gujarat, India</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Virtual Science Laboratory • Educational Initiative, India</span>
+        <span>Interactive simulations powered by <a href="https://phet.colorado.edu/" target="_blank" rel="noopener noreferrer">PhET Interactive Simulations</a>, University of Colorado Boulder (CC-BY 4.0).</span>
+      </div>
+    </div>
+  </footer>
+  <script src="assets/js/main.js" defer></script>
 </body>
 </html>

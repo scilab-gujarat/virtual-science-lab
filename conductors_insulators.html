@@ -1,9 +1,16 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-  <title>વિદ્યુત-સુવાહક તથા વિદ્યુત-અસુવાહક</title>
-  <link rel="stylesheet" href="style.css">
-
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Electrical Conductors and Insulators (PHY-201) | Virtual Science Laboratory</title>
+  <meta name="description" content="Test everyday materials inside a closed DC circuit to classify them as electrical conductors or insulators based on bulb illumination.">
+  <meta name="author" content="Nikhil Patel — Virtual Science Laboratory">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&family=Noto+Sans+Gujarati:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
   <!-- Google Analytics -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-TB4PL3FSNC"></script>
   <script>
@@ -12,78 +19,255 @@
     gtag('js', new Date());
     gtag('config', 'G-TB4PL3FSNC');
   </script>
-
 </head>
 <body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="index.html" class="brand">
+        <span class="brand-mark"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 2v7.31L4.8 18.6A2 2 0 0 0 6.5 21.5h11a2 2 0 0 0 1.7-2.9L14 9.31V2"/><path d="M8.5 2h7"/><path d="M7 15h10"/></svg></span>
+        <span class="brand-text">
+          <span class="brand-title">Virtual Science Laboratory</span>
+          <span class="brand-sub">Standards 6–10 • School Science Portal</span>
+        </span>
+      </a>
+      <button type="button" class="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="primary-nav">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+      <nav aria-label="Primary navigation">
+        <ul id="primary-nav" class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="physics.html" class="active" aria-current="page">Physics</a></li>
+          <li><a href="chemistry.html">Chemistry</a></li>
+          <li><a href="biology.html">Biology</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="conductors_insulators_gu.html" class="nav-lang" lang="gu"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="width:15px;height:15px"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg><span>ગુજરાતી</span></a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <nav class="breadcrumb-bar" aria-label="Breadcrumb">
+    <div class="container">
+      <ol class="breadcrumb">
+        <li><a href="index.html">Home</a></li><li><a href="physics.html">Physics Lab</a></li><li><a href="physics.html">Electricity &amp; Magnetism</a></li><li aria-current="page">PHY-201</li>
+      </ol>
+    </div>
+  </nav>
 
-<h1>પ્રયોગ: વિદ્યુત-સુવાહક તથા વિદ્યુત-અસુવાહક</h1>
+  <main id="main-content">
+    <section class="lab-header">
+      <div class="container">
+        <div class="lab-header-top">
+          <span class="lab-code">PHY-201</span>
+          <span class="tag tag--physics">Electricity &amp; Magnetism</span>
+          <span class="tag tag--neutral">Std 6–10</span>
+        </div>
+        <h1>Electrical Conductors and Insulators</h1>
+        <p class="lab-subtitle">Test everyday materials inside a closed DC circuit to classify them as electrical conductors or insulators based on bulb illumination.</p>
+        <div class="lab-header-actions">
+          <button type="button" class="btn btn--primary btn--sm" data-print-manual>
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg><span>Print Lab Worksheet</span>
+          </button>
+          <a href="conductors_insulators_gu.html" class="btn btn--outline btn--sm" lang="gu"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="width:15px;height:15px"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg><span>ગુજરાતી આવૃત્તિ</span></a>
+          <a href="physics.html" class="btn btn--outline btn--sm">← Back to Physics Lab</a>
+        </div>
+      </div>
+    </section>
 
-<h3>ઉદ્દેશ</h3>
-<p>કયા પદાર્થો વિદ્યુત પ્રવાહ પસાર કરે છે અને કયા નથી કરતા તે ઓળખવું.</p>
+    <div class="container lab-layout">
+      <aside class="lab-toc" aria-label="Manual Contents">
+        <div class="lab-toc-title">Manual Contents</div>
+        <ul>
+          <li><a href="#aim">01. Aim / Objective</a></li>
+          <li><a href="#outcomes">02. Learning Outcomes</a></li>
+          <li><a href="#apparatus">03. Apparatus & Requirements</a></li>
+          <li><a href="#theory">04. Theory & Scientific Principle</a></li>
+          <li><a href="#procedure">05. Procedure</a></li>
+          <li><a href="#simulation">06. Interactive Virtual Simulation</a></li>
+          <li><a href="#observation">07. Observation Table</a></li>
+          <li><a href="#result">08. Result & Conclusion</a></li>
+          <li><a href="#precautions">09. Safety Precautions</a></li>
+          <li><a href="#viva">10. Viva-Voce & Self-Check Questions</a></li>
+        </ul>
+      </aside>
 
-<h3>આવશ્યક સામગ્રી</h3>
-<ul>
-  <li>સેલ</li>
-  <li>બલ્બ</li>
-  <li>તાર</li>
-  <li>લોખંડની પિન</li>
-  <li>લાકડું</li>
-  <li>પ્લાસ્ટિક</li>
-  <li>કોઈન</li>
-</ul>
+      <div>
+        <article class="lab-manual">
+          <section id="aim" class="manual-section">
+            <h2><span class="sec-num">01</span> Aim / Objective</h2>
+            <p>To identify and classify different materials as electrical conductors or insulators using a simple virtual electric circuit.</p>
+          </section>
 
-<h3>સિદ્ધાંત</h3>
-<p>
-જે પદાર્થો વિદ્યુત પ્રવાહને પસાર થવા દે છે તેને વિદ્યુત-સુવાહક કહે છે.
-જે પદાર્થો વિદ્યુત પ્રવાહને પસાર થવા દેતા નથી તેને વિદ્યુત-અસુવાહક કહે છે.
-</p>
+          <section id="outcomes" class="manual-section">
+            <h2><span class="sec-num">02</span> Learning Outcomes</h2>
+            <ul>
+            <li>Define electrical conductors and insulators with everyday examples.</li>
+            <li>Construct a complete closed DC circuit with a battery, bulb, and test gap.</li>
+            <li>Explain why electrical wires use metallic cores surrounded by plastic insulation.</li>
+            </ul>
+          </section>
 
-<h3>વર્ચ્યુઅલ પ્રયોગ</h3>
+          <section id="apparatus" class="manual-section">
+            <h2><span class="sec-num">03</span> Apparatus & Requirements</h2>
+            <ul>
+            <li>Virtual DC cell / battery</li>
+            <li>Virtual incandescent bulb & connecting wires</li>
+            <li>Test samples: Coin, Paper clip, Pencil lead (graphite), Eraser, Wood/Dollar bill, Rubber</li>
+            </ul>
+          </section>
 
-<iframe 
-src="https://phet.colorado.edu/sims/html/circuit-construction-kit-dc/latest/circuit-construction-kit-dc_en.html"
-width="100%" height="400">
-</iframe>
+          <section id="theory" class="manual-section">
+            <h2><span class="sec-num">04</span> Theory & Scientific Principle</h2>
+          <p>Materials that allow electric current to pass through them easily are called <strong>electrical conductors</strong> (such as copper, iron, aluminium, and silver). Conductors contain free electrons that drift when a potential difference is applied.</p>
+          <p>Materials that strongly resist the flow of electric current are called <strong>electrical insulators</strong> (such as rubber, plastic, dry wood, and glass). Insulators protect users from electric shock by keeping current confined within wires.</p>
+          <div class="formula-box">Closed Loop + Conductor → Current Flows (Bulb ON)   |   Insulator → No Current (Bulb OFF)</div>
+          </section>
 
-<p>
-વર્ચ્યુઅલ સર્કિટમાં વિવિધ પદાર્થો જોડીને જુઓ કે બલ્બ પ્રગટે છે કે નહીં.
-</p>
+          <section id="procedure" class="manual-section">
+            <h2><span class="sec-num">05</span> Procedure</h2>
+            <ol>
+            <li>Open the simulation and choose the <strong>Lab</strong> module.</li>
+            <li>Connect a battery, a bulb, and two open wire ends to form a simple tester circuit with a gap.</li>
+            <li>Scroll down in the left component panel to find test objects (Paper Clip, Coin, Pencil, Eraser, Hand/Dog, Dollar Bill).</li>
+            <li>Place each object one at a time across the circuit gap and note whether the bulb lights up.</li>
+            <li>Record your observations and classify each object.</li>
+            </ol>
+          </section>
 
-<h3>નિરીક્ષણ</h3>
-<table border="1" width="100%" cellpadding="5">
-<tr>
-<th>પદાર્થ</th>
-<th>બલ્બ પ્રગટે છે?</th>
-<th>નિષ્કર્ષ</th>
-</tr>
-<tr>
-<td>લોખંડ</td>
-<td>હા</td>
-<td>વિદ્યુત-સુવાહક</td>
-</tr>
-<tr>
-<td>પ્લાસ્ટિક</td>
-<td>ના</td>
-<td>વિદ્યુત-અસુવાહક</td>
-</tr>
-<tr>
-<td>લાકડું</td>
-<td>ના</td>
-<td>વિદ્યુત-અસુવાહક</td>
-</tr>
-</table>
+          <section id="simulation" class="manual-section">
+            <h2><span class="sec-num">06</span> Interactive Virtual Simulation</h2>
+            <div class="sim-wrapper" id="sim-phy201">
+              <div class="sim-toolbar">
+                <span><strong>PhET Simulation:</strong> Circuit Construction Kit: DC</span>
+                <div class="sim-toolbar-actions">
+                  <button type="button" class="btn btn--outline btn--sm" data-fullscreen-target="sim-phy201">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg><span>Fullscreen</span>
+                  </button>
+                  <a href="https://phet.colorado.edu/sims/html/circuit-construction-kit-dc/latest/circuit-construction-kit-dc_en.html" target="_blank" rel="noopener noreferrer" class="btn btn--outline btn--sm">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg><span>Open Direct</span>
+                  </a>
+                </div>
+              </div>
+              <div class="sim-frame-box">
+                <iframe
+                  src="https://phet.colorado.edu/sims/html/circuit-construction-kit-dc/latest/circuit-construction-kit-dc_en.html"
+                  title="Circuit Construction Kit: DC — Interactive Simulation"
+                  loading="lazy"
+                  allowfullscreen>
+                </iframe>
+              </div>
+            </div>
+            <p class="sim-caption">Drag items from the component toolbox into your circuit gap to test conductivity. (Source: PhET Interactive Simulations, University of Colorado Boulder.)</p>
+          </section>
 
-<h3>નિષ્કર્ષ</h3>
-<p>
-ધાતુઓ સામાન્ય રીતે વિદ્યુત-સુવાહક હોય છે જ્યારે લાકડું અને પ્લાસ્ટિક વિદ્યુત-અસુવાહક હોય છે.
-</p>
+          <section id="observation" class="manual-section">
+            <h2><span class="sec-num">07</span> Observation Table</h2>
+            <div class="table-wrap">
+              <table class="obs-table">
+                <thead>
+                  <tr><th>Test Material</th><th>Bulb Lights Up?</th><th>Current Flow</th><th>Classification</th></tr>
+                </thead>
+                <tbody>
+                <tr><td>Iron / Paper Clip</td><td>Yes</td><td>Yes</td><td>Conductor</td></tr>
+                <tr><td>Metal Coin</td><td>Yes</td><td>Yes</td><td>Conductor</td></tr>
+                <tr><td>Pencil (Graphite core)</td><td>Yes (dim)</td><td>Partial / Yes</td><td>Weak Conductor</td></tr>
+                <tr><td>Rubber Eraser</td><td>No</td><td>No</td><td>Insulator</td></tr>
+                <tr><td>Paper / Dry Wood</td><td>No</td><td>No</td><td>Insulator</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
 
-<h3>સાવચેતી</h3>
-<p>
-વાસ્તવિક પ્રયોગ દરમિયાન નંગા તારને સીધા સ્પર્શ ન કરવો.
-</p>
+          <section id="result" class="manual-section">
+            <h2><span class="sec-num">08</span> Result & Conclusion</h2>
+            <div class="callout">
+              <p><strong>Conclusion:</strong> Metals (and graphite) allow electric current to flow and are classified as conductors, whereas rubber, plastic, paper, and dry wood block current flow and are insulators.</p>
+            </div>
+          </section>
 
-<a class="button" href="index.html">હોમ પેજ પર પાછા જાઓ</a>
+          <section id="precautions" class="manual-section">
+            <h2><span class="sec-num">09</span> Safety Precautions</h2>
+            <div class="callout callout--safety">
+              <ul>
+              <li>In a physical laboratory, never test mains (230 V AC) electricity—use only low-voltage DC cells (1.5 V–6 V).</li>
+              <li>Never touch exposed bare wires with wet hands, as impure water conducts electricity.</li>
+              </ul>
+            </div>
+          </section>
 
+          <section id="viva" class="manual-section">
+            <h2><span class="sec-num">10</span> Viva-Voce & Self-Check Questions</h2>
+            <div class="viva-list">
+            <details class="viva-item">
+              <summary>Why are electric wire coatings made of PVC or rubber?</summary>
+              <p>PVC and rubber are insulators that prevent electric shock and accidental short circuits.</p>
+            </details>
+            <details class="viva-item">
+              <summary>Is pure water a good conductor?</summary>
+              <p>Pure distilled water is a poor conductor, whereas tap water containing dissolved salts conducts electricity.</p>
+            </details>
+            <details class="viva-item">
+              <summary>Name one non-metal that conducts electricity.</summary>
+              <p>Graphite (a form of carbon, found inside pencil leads) is a good conductor of electricity.</p>
+            </details>
+            </div>
+          </section>
+        </article>
+
+        <nav class="lab-pager" aria-label="Adjacent practicals">
+          <a href="archimedes_mirror.html" class="pager-link">
+            <span class="pager-label">← Previous Practical</span>
+            <span class="pager-title">Archimedes’ Burning Mirrors &amp; Solar Concentration</span>
+          </a>
+          <a href="electromagnet.html" class="pager-link pager-link--next">
+            <span class="pager-label">Next Practical →</span>
+            <span class="pager-title">Construction and Working of an Electromagnet</span>
+          </a>
+        </nav>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">Virtual Science Laboratory</div>
+          <p class="footer-desc">An open educational portal enabling school students (Standards 6–10) to perform structured virtual experiments in Physics, Chemistry, and Biology aligned with NCERT and GSEB curricula.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Laboratories</h4>
+          <ul>
+            <li><a href="physics.html">Physics Lab (English)</a></li>
+            <li><a href="physics_gu.html">Physics Lab (ગુજરાતી)</a></li>
+            <li><a href="chemistry.html">Chemistry Lab</a></li>
+            <li><a href="biology.html">Biology Lab</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Academic</h4>
+          <ul>
+            <li><a href="about.html">About & Curriculum</a></li>
+            <li><a href="about.html#methodology">Lab Report Format</a></li>
+            <li><a href="about.html#attribution">PhET Attribution</a></li>
+            <li><a href="https://phet.colorado.edu/" target="_blank" rel="noopener noreferrer">PhET Simulations ↗</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="mailto:nikhilpatel.9725@gmail.com?subject=Virtual%20Science%20Lab%20Inquiry">nikhilpatel.9725@gmail.com</a></li>
+            <li><a href="https://github.com/nikhilpatel9725-cyber/virtual-science-lab" target="_blank" rel="noopener noreferrer">GitHub Repository ↗</a></li>
+            <li><span class="text-muted">Gujarat, India</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Virtual Science Laboratory • Educational Initiative, India</span>
+        <span>Interactive simulations powered by <a href="https://phet.colorado.edu/" target="_blank" rel="noopener noreferrer">PhET Interactive Simulations</a>, University of Colorado Boulder (CC-BY 4.0).</span>
+      </div>
+    </div>
+  </footer>
+  <script src="assets/js/main.js" defer></script>
 </body>
 </html>

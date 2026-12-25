@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Natural Selection and Adaptation (BIO-101) | Virtual Science Laboratory</title>
+  <meta name="description" content="Model how fur colour mutations, predators, and environmental backgrounds drive population survival over generations.">
+  <meta name="author" content="Nikhil Patel — Virtual Science Laboratory">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&family=Noto+Sans+Gujarati:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <!-- Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-TB4PL3FSNC"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-TB4PL3FSNC');
+  </script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="index.html" class="brand">
+        <span class="brand-mark"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 2v7.31L4.8 18.6A2 2 0 0 0 6.5 21.5h11a2 2 0 0 0 1.7-2.9L14 9.31V2"/><path d="M8.5 2h7"/><path d="M7 15h10"/></svg></span>
+        <span class="brand-text">
+          <span class="brand-title">Virtual Science Laboratory</span>
+          <span class="brand-sub">Standards 6–10 • School Science Portal</span>
+        </span>
+      </a>
+      <button type="button" class="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="primary-nav">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+      <nav aria-label="Primary navigation">
+        <ul id="primary-nav" class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="physics.html">Physics</a></li>
+          <li><a href="chemistry.html">Chemistry</a></li>
+          <li><a href="biology.html" class="active" aria-current="page">Biology</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="physics_gu.html" class="nav-lang" lang="gu"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="width:15px;height:15px"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg><span>ગુજરાતી</span></a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <nav class="breadcrumb-bar" aria-label="Breadcrumb">
+    <div class="container">
+      <ol class="breadcrumb">
+        <li><a href="index.html">Home</a></li><li><a href="biology.html">Biology Lab</a></li><li><a href="biology.html">Evolution &amp; Adaptation</a></li><li aria-current="page">BIO-101</li>
+      </ol>
+    </div>
+  </nav>
+
+  <main id="main-content">
+    <section class="lab-header">
+      <div class="container">
+        <div class="lab-header-top">
+          <span class="lab-code">BIO-101</span>
+          <span class="tag tag--biology">Evolution &amp; Adaptation</span>
+          <span class="tag tag--neutral">Std 9–10</span>
+        </div>
+        <h1>Natural Selection and Adaptation</h1>
+        <p class="lab-subtitle">Model how fur colour mutations, predators, and environmental backgrounds drive population survival over generations.</p>
+        <div class="lab-header-actions">
+          <button type="button" class="btn btn--primary btn--sm" data-print-manual>
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg><span>Print Lab Worksheet</span>
+          </button>
+          
+          <a href="biology.html" class="btn btn--outline btn--sm">← Back to Biology Lab</a>
+        </div>
+      </div>
+    </section>
+
+    <div class="container lab-layout">
+      <aside class="lab-toc" aria-label="Manual Contents">
+        <div class="lab-toc-title">Manual Contents</div>
+        <ul>
+          <li><a href="#aim">01. Aim / Objective</a></li>
+          <li><a href="#outcomes">02. Learning Outcomes</a></li>
+          <li><a href="#apparatus">03. Apparatus & Requirements</a></li>
+          <li><a href="#theory">04. Theory & Scientific Principle</a></li>
+          <li><a href="#procedure">05. Procedure</a></li>
+          <li><a href="#simulation">06. Interactive Virtual Simulation</a></li>
+          <li><a href="#observation">07. Observation Table</a></li>
+          <li><a href="#result">08. Result & Conclusion</a></li>
+          <li><a href="#precautions">09. Safety Precautions</a></li>
+          <li><a href="#viva">10. Viva-Voce & Self-Check Questions</a></li>
+        </ul>
+      </aside>
+
+      <div>
+        <article class="lab-manual">
+          <section id="aim" class="manual-section">
+            <h2><span class="sec-num">01</span> Aim / Objective</h2>
+            <p>To observe how heritable traits, environmental pressures, and predators drive natural selection in a rabbit population.</p>
+          </section>
+
+          <section id="outcomes" class="manual-section">
+            <h2><span class="sec-num">02</span> Learning Outcomes</h2>
+            <ul>
+            <li>Explain how variation arises through genetic mutation.</li>
+            <li>Predict how camouflage impacts survival in snowy versus brown habitats.</li>
+            <li>Interpret population-over-time graphs across multiple generations.</li>
+            </ul>
+          </section>
+
+          <section id="apparatus" class="manual-section">
+            <h2><span class="sec-num">03</span> Apparatus & Requirements</h2>
+            <ul>
+            <li>Virtual rabbit population simulator with Add a Mate button</li>
+            <li>Mutation selectors (Fur colour, Ear shape, Teeth)</li>
+            <li>Environmental factor toggles (Wolves, Tough Food) & Population Graph</li>
+            </ul>
+          </section>
+
+          <section id="theory" class="manual-section">
+            <h2><span class="sec-num">04</span> Theory & Scientific Principle</h2>
+          <p>Natural selection, formulated by Charles Darwin, describes the process by which organisms with traits better suited to their environment tend to survive longer and reproduce more successfully than less-adapted individuals.</p>
+          <p>Over successive generations, beneficial heritable variations—such as brown fur camouflage against soil or white fur against snow—increase in frequency within the population.</p>
+          <div class="formula-box">Variation (Mutation) + Selection Pressure → Differential Survival → Adaptation</div>
+          </section>
+
+          <section id="procedure" class="manual-section">
+            <h2><span class="sec-num">05</span> Procedure</h2>
+            <ol>
+            <li>Open the <strong>Lab</strong> module and click <strong>Add a Mate</strong>.</li>
+            <li>After two generations, introduce the <strong>Brown Fur</strong> dominant mutation.</li>
+            <li>Wait one generation, then enable <strong>Wolves</strong> under Environmental Factors.</li>
+            <li>Compare survival in the default brown soil habitat versus switching the environment to <strong>Snowy</strong>.</li>
+            <li>Observe changes using the <strong>Population</strong> graph.</li>
+            </ol>
+          </section>
+
+          <section id="simulation" class="manual-section">
+            <h2><span class="sec-num">06</span> Interactive Virtual Simulation</h2>
+            <div class="sim-wrapper" id="sim-bio101">
+              <div class="sim-toolbar">
+                <span><strong>PhET Simulation:</strong> Natural Selection</span>
+                <div class="sim-toolbar-actions">
+                  <button type="button" class="btn btn--outline btn--sm" data-fullscreen-target="sim-bio101">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg><span>Fullscreen</span>
+                  </button>
+                  <a href="https://phet.colorado.edu/sims/html/natural-selection/latest/natural-selection_en.html" target="_blank" rel="noopener noreferrer" class="btn btn--outline btn--sm">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg><span>Open Direct</span>
+                  </a>
+                </div>
+              </div>
+              <div class="sim-frame-box">
+                <iframe
+                  src="https://phet.colorado.edu/sims/html/natural-selection/latest/natural-selection_en.html"
+                  title="Natural Selection — Interactive Simulation"
+                  loading="lazy"
+                  allowfullscreen>
+                </iframe>
+              </div>
+            </div>
+            <p class="sim-caption">Toggle between brown and snowy habitats while wolves hunt to observe camouflage selection. (Source: PhET Interactive Simulations, University of Colorado Boulder.)</p>
+          </section>
+
+          <section id="observation" class="manual-section">
+            <h2><span class="sec-num">07</span> Observation Table</h2>
+            <div class="table-wrap">
+              <table class="obs-table">
+                <thead>
+                  <tr><th>Habitat</th><th>Predator Pressure</th><th>Dominant Trait After 5 Generations</th><th>Reason</th></tr>
+                </thead>
+                <tbody>
+                <tr><td>Brown soil / Equator</td><td>Wolves active</td><td>Brown fur increases</td><td>Better camouflage against soil</td></tr>
+                <tr><td>Snowy / Arctic</td><td>Wolves active</td><td>White fur increases</td><td>Better camouflage against snow</td></tr>
+                <tr><td>Any habitat</td><td>No predators / Limited food</td><td>Competition drives size/teeth traits</td><td>Selective advantage in foraging</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+
+          <section id="result" class="manual-section">
+            <h2><span class="sec-num">08</span> Result & Conclusion</h2>
+            <div class="callout">
+              <p><strong>Conclusion:</strong> Natural selection favours individuals whose inherited traits best match their immediate environment, shifting population composition across generations.</p>
+            </div>
+          </section>
+
+          <section id="precautions" class="manual-section">
+            <h2><span class="sec-num">09</span> Safety Precautions</h2>
+            <div class="callout callout--safety">
+              <ul>
+              <li>Use simulation speed thoughtfully—allowing uncontrolled reproduction without limiting factors illustrates exponential population growth.</li>
+              <li>Remember natural selection acts on populations over generations, not by an individual 'choosing' to adapt.</li>
+              </ul>
+            </div>
+          </section>
+
+          <section id="viva" class="manual-section">
+            <h2><span class="sec-num">10</span> Viva-Voce & Self-Check Questions</h2>
+            <div class="viva-list">
+            <details class="viva-item">
+              <summary>What is a mutation in this simulation?</summary>
+              <p>A random, heritable change in a gene that introduces a new physical variation such as brown fur or longer teeth.</p>
+            </details>
+            <details class="viva-item">
+              <summary>Does an environment cause useful mutations to appear on purpose?</summary>
+              <p>No; mutations occur randomly, and the environment filters which existing variations survive best.</p>
+            </details>
+            <details class="viva-item">
+              <summary>What happens when the habitat switches suddenly from brown soil to snow?</summary>
+              <p>Previously favoured brown rabbits become visible to predators while white rabbits gain survival advantage.</p>
+            </details>
+            </div>
+          </section>
+        </article>
+
+        <nav class="lab-pager" aria-label="Adjacent practicals">
+<div></div>
+          <a href="neuron.html" class="pager-link pager-link--next">
+            <span class="pager-label">Next Practical →</span>
+            <span class="pager-title">Structure and Signal Transmission in a Neuron</span>
+          </a>
+        </nav>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">Virtual Science Laboratory</div>
+          <p class="footer-desc">An open educational portal enabling school students (Standards 6–10) to perform structured virtual experiments in Physics, Chemistry, and Biology aligned with NCERT and GSEB curricula.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Laboratories</h4>
+          <ul>
+            <li><a href="physics.html">Physics Lab (English)</a></li>
+            <li><a href="physics_gu.html">Physics Lab (ગુજરાતી)</a></li>
+            <li><a href="chemistry.html">Chemistry Lab</a></li>
+            <li><a href="biology.html">Biology Lab</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Academic</h4>
+          <ul>
+            <li><a href="about.html">About & Curriculum</a></li>
+            <li><a href="about.html#methodology">Lab Report Format</a></li>
+            <li><a href="about.html#attribution">PhET Attribution</a></li>
+            <li><a href="https://phet.colorado.edu/" target="_blank" rel="noopener noreferrer">PhET Simulations ↗</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="mailto:nikhilpatel.9725@gmail.com?subject=Virtual%20Science%20Lab%20Inquiry">nikhilpatel.9725@gmail.com</a></li>
+            <li><a href="https://github.com/nikhilpatel9725-cyber/virtual-science-lab" target="_blank" rel="noopener noreferrer">GitHub Repository ↗</a></li>
+            <li><span class="text-muted">Gujarat, India</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Virtual Science Laboratory • Educational Initiative, India</span>
+        <span>Interactive simulations powered by <a href="https://phet.colorado.edu/" target="_blank" rel="noopener noreferrer">PhET Interactive Simulations</a>, University of Colorado Boulder (CC-BY 4.0).</span>
+      </div>
+    </div>
+  </footer>
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>

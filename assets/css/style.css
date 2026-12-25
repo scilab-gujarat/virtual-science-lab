@@ -1,0 +1,1541 @@
+/* ==========================================================================
+   Virtual Science Laboratory — Academic Design System
+   Typography: Source Serif 4 (headings), Inter & Noto Sans Gujarati (body)
+   Palette: Deep Academic Navy, Slate Neutral, Subtle Discipline Accents
+   ========================================================================== */
+
+:root {
+  /* Institutional Palette */
+  --navy-950: #07192f;
+  --navy-900: #0b2545;
+  --navy-800: #133c6b;
+  --navy-700: #1e4f88;
+  --navy-100: #e8f0f9;
+  --navy-50: #f3f7fc;
+
+  /* Neutrals */
+  --bg-page: #f8fafc;
+  --bg-surface: #ffffff;
+  --bg-subtle: #f1f5f9;
+  --border: #e2e8f0;
+  --border-strong: #cbd5e1;
+
+  --text-primary: #0f172a;
+  --text-body: #334155;
+  --text-muted: #64748b;
+  --text-inverse: #ffffff;
+
+  /* Discipline Tokens (muted scholarly tones) */
+  --phy-fg: #1d4ed8;
+  --phy-bg: #eff6ff;
+  --phy-border: #bfdbfe;
+
+  --chm-fg: #0f766e;
+  --chm-bg: #f0fdfa;
+  --chm-border: #99f6e4;
+
+  --bio-fg: #15803d;
+  --bio-bg: #f0fdf4;
+  --bio-border: #bbf7d0;
+
+  --lang-fg: #92400e;
+  --lang-bg: #fffbeb;
+  --lang-border: #fde68a;
+
+  /* Typography */
+  --font-serif: "Source Serif 4", Georgia, "Times New Roman", serif;
+  --font-sans: "Inter", "Noto Sans Gujarati", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Layout & Spacing */
+  --container-max: 1180px;
+  --nav-height: 68px;
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+
+  /* Elevation */
+  --shadow-xs: 0 1px 2px rgba(15, 23, 42, 0.05);
+  --shadow-sm: 0 2px 8px rgba(15, 23, 42, 0.06);
+  --shadow-md: 0 8px 24px rgba(15, 23, 42, 0.08);
+
+  /* Motion */
+  --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+/* ===== Reset ===== */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: calc(var(--nav-height) + 20px);
+  font-size: 16px;
+}
+
+body {
+  font-family: var(--font-sans);
+  color: var(--text-body);
+  background-color: var(--bg-page);
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+img, svg {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  color: var(--navy-700);
+  text-decoration: none;
+  transition: color 0.18s var(--ease);
+}
+
+a:hover {
+  color: var(--navy-900);
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+summary:focus-visible {
+  outline: 2px solid var(--navy-700);
+  outline-offset: 2px;
+}
+
+/* ===== Accessibility ===== */
+.skip-link {
+  position: absolute;
+  top: -100%;
+  left: 16px;
+  z-index: 1000;
+  background: var(--navy-900);
+  color: #fff;
+  padding: 10px 16px;
+  border-radius: var(--radius-sm);
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.skip-link:focus {
+  top: 12px;
+  color: #fff;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* ===== Typography ===== */
+h1, h2, h3, h4 {
+  color: var(--text-primary);
+  line-height: 1.25;
+  font-weight: 700;
+}
+
+h1, .font-serif {
+  font-family: var(--font-serif);
+}
+
+html[lang="gu"] h1,
+html[lang="gu"] .font-serif,
+html[lang="gu"] .brand-title {
+  font-family: "Noto Sans Gujarati", var(--font-sans);
+  line-height: 1.38;
+}
+
+.container {
+  width: 100%;
+  max-width: var(--container-max);
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.section {
+  padding: 64px 0;
+}
+
+.section--alt {
+  background: var(--bg-surface);
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+}
+
+.section-header {
+  max-width: 680px;
+  margin-bottom: 36px;
+}
+
+.section-eyebrow {
+  display: inline-block;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--navy-700);
+  margin-bottom: 8px;
+}
+
+.section-header h2 {
+  font-family: var(--font-serif);
+  font-size: clamp(1.6rem, 2.5vw, 2.05rem);
+  letter-spacing: -0.015em;
+  margin-bottom: 10px;
+}
+
+html[lang="gu"] .section-header h2 {
+  font-family: "Noto Sans Gujarati", var(--font-sans);
+  letter-spacing: 0;
+}
+
+.section-header p {
+  color: var(--text-muted);
+  font-size: 1rem;
+}
+
+/* ===== Top Institutional Utility Strip & Header ===== */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(255, 255, 255, 0.96);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--border);
+}
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  height: var(--nav-height);
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--navy-900);
+  text-decoration: none;
+  flex-shrink: 0;
+}
+
+.brand:hover {
+  color: var(--navy-900);
+}
+
+.brand-mark {
+  width: 36px;
+  height: 36px;
+  border-radius: 9px;
+  background: var(--navy-900);
+  color: #fff;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+}
+
+.brand-mark svg {
+  width: 21px;
+  height: 21px;
+}
+
+.brand-text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.15;
+}
+
+.brand-title {
+  font-family: var(--font-serif);
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--navy-900);
+  letter-spacing: -0.01em;
+}
+
+.brand-sub {
+  font-size: 0.72rem;
+  color: var(--text-muted);
+  font-weight: 500;
+  letter-spacing: 0.02em;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  list-style: none;
+}
+
+.nav-links a {
+  display: inline-flex;
+  align-items: center;
+  padding: 8px 12px;
+  border-radius: var(--radius-sm);
+  font-size: 0.92rem;
+  font-weight: 500;
+  color: var(--text-body);
+  transition: background-color 0.15s var(--ease), color 0.15s var(--ease);
+}
+
+.nav-links a:hover {
+  background: var(--bg-subtle);
+  color: var(--navy-900);
+}
+
+.nav-links a.active,
+.nav-links a[aria-current="page"] {
+  background: var(--navy-50);
+  color: var(--navy-900);
+  font-weight: 600;
+}
+
+.nav-lang {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-sm);
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: var(--navy-900);
+  background: var(--bg-surface);
+  white-space: nowrap;
+  transition: all 0.15s var(--ease);
+}
+
+.nav-lang:hover {
+  background: var(--navy-50);
+  border-color: var(--navy-700);
+  color: var(--navy-900);
+}
+
+.nav-toggle {
+  display: none;
+  background: transparent;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 7px 9px;
+  cursor: pointer;
+  color: var(--navy-900);
+}
+
+.nav-toggle svg {
+  width: 22px;
+  height: 22px;
+}
+
+/* ===== Breadcrumbs ===== */
+.breadcrumb-bar {
+  background: var(--bg-surface);
+  border-bottom: 1px solid var(--border);
+  padding: 12px 0;
+  font-size: 0.85rem;
+}
+
+.breadcrumb {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  list-style: none;
+  color: var(--text-muted);
+}
+
+.breadcrumb li {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.breadcrumb li:not(:last-child)::after {
+  content: "/";
+  color: var(--border-strong);
+}
+
+.breadcrumb a {
+  color: var(--text-muted);
+}
+
+.breadcrumb a:hover {
+  color: var(--navy-900);
+  text-decoration: underline;
+}
+
+.breadcrumb [aria-current="page"] {
+  color: var(--text-primary);
+  font-weight: 500;
+}
+
+/* ===== Hero (Homepage) ===== */
+.hero {
+  background: var(--navy-900);
+  color: var(--text-inverse);
+  padding: 72px 0 68px;
+  border-bottom: 4px solid var(--navy-700);
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.85fr);
+  gap: 48px;
+  align-items: center;
+}
+
+.hero-kicker {
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #bae6fd;
+  margin-bottom: 14px;
+}
+
+.hero h1 {
+  color: #ffffff;
+  font-size: clamp(2rem, 3.6vw, 2.95rem);
+  letter-spacing: -0.02em;
+  line-height: 1.14;
+  margin-bottom: 18px;
+}
+
+.hero-lead {
+  font-size: 1.08rem;
+  line-height: 1.68;
+  color: #e2e8f0;
+  max-width: 580px;
+  margin-bottom: 28px;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.hero-stats {
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: var(--radius-md);
+  padding: 28px;
+}
+
+.hero-stats-title {
+  font-size: 0.76rem;
+  text-transform: uppercase;
+  letter-spacing: 0.09em;
+  color: #bae6fd;
+  font-weight: 600;
+  margin-bottom: 18px;
+}
+
+.stat-list {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.stat-item {
+  border-top: 1px solid rgba(255, 255, 255, 0.14);
+  padding-top: 12px;
+}
+
+.stat-value {
+  font-family: var(--font-serif);
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #ffffff;
+  line-height: 1.1;
+}
+
+.stat-label {
+  font-size: 0.83rem;
+  color: #cbd5e1;
+  margin-top: 4px;
+}
+
+/* ===== Page Banner (Lab Hubs & About) ===== */
+.page-banner {
+  background: var(--navy-900);
+  color: #ffffff;
+  padding: 48px 0 44px;
+  border-bottom: 3px solid var(--navy-700);
+}
+
+.page-banner--physics { border-bottom-color: #2563eb; }
+.page-banner--chemistry { border-bottom-color: #0d9488; }
+.page-banner--biology { border-bottom-color: #16a34a; }
+
+.page-banner-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+
+.page-banner .section-eyebrow {
+  color: #bae6fd;
+}
+
+.page-banner h1 {
+  color: #ffffff;
+  font-size: clamp(1.85rem, 3vw, 2.45rem);
+  letter-spacing: -0.02em;
+  margin-bottom: 10px;
+}
+
+.page-banner p {
+  color: #e2e8f0;
+  max-width: 680px;
+  font-size: 1.02rem;
+}
+
+/* ===== Buttons ===== */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 11px 20px;
+  border-radius: var(--radius-sm);
+  font-size: 0.94rem;
+  font-weight: 600;
+  font-family: var(--font-sans);
+  cursor: pointer;
+  border: 1px solid transparent;
+  transition: all 0.16s var(--ease);
+  text-decoration: none;
+  line-height: 1.2;
+}
+
+.btn svg {
+  width: 17px;
+  height: 17px;
+  flex-shrink: 0;
+}
+
+.btn--primary {
+  background: var(--navy-900);
+  color: #ffffff;
+}
+
+.btn--primary:hover {
+  background: var(--navy-800);
+  color: #ffffff;
+  transform: translateY(-1px);
+  box-shadow: var(--shadow-sm);
+}
+
+.btn--light {
+  background: #ffffff;
+  color: var(--navy-900);
+}
+
+.btn--light:hover {
+  background: var(--navy-50);
+  color: var(--navy-900);
+  transform: translateY(-1px);
+}
+
+.btn--ghost-light {
+  background: transparent;
+  color: #ffffff;
+  border-color: rgba(255, 255, 255, 0.35);
+}
+
+.btn--ghost-light:hover {
+  background: rgba(255, 255, 255, 0.1);
+  color: #ffffff;
+  border-color: #ffffff;
+}
+
+.btn--outline {
+  background: var(--bg-surface);
+  color: var(--navy-900);
+  border-color: var(--border-strong);
+}
+
+.btn--outline:hover {
+  background: var(--bg-subtle);
+  border-color: var(--navy-700);
+  color: var(--navy-900);
+}
+
+.btn--sm {
+  padding: 7px 13px;
+  font-size: 0.84rem;
+}
+
+/* ===== Department Cards (Homepage) ===== */
+.dept-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.dept-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  box-shadow: var(--shadow-xs);
+  transition: transform 0.2s var(--ease), box-shadow 0.2s var(--ease), border-color 0.2s var(--ease);
+}
+
+.dept-card:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-md);
+  border-color: var(--border-strong);
+}
+
+.dept-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.dept-icon {
+  width: 42px;
+  height: 42px;
+  border-radius: 10px;
+  display: grid;
+  place-items: center;
+}
+
+.dept-icon svg {
+  width: 22px;
+  height: 22px;
+}
+
+.dept-icon--physics { background: var(--phy-bg); color: var(--phy-fg); }
+.dept-icon--chemistry { background: var(--chm-bg); color: var(--chm-fg); }
+.dept-icon--biology { background: var(--bio-bg); color: var(--bio-fg); }
+
+.tag {
+  display: inline-flex;
+  align-items: center;
+  padding: 3px 9px;
+  border-radius: 4px;
+  font-size: 0.74rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+}
+
+.tag--physics { background: var(--phy-bg); color: var(--phy-fg); }
+.tag--chemistry { background: var(--chm-bg); color: var(--chm-fg); }
+.tag--biology { background: var(--bio-bg); color: var(--bio-fg); }
+.tag--neutral { background: var(--bg-subtle); color: var(--text-body); }
+.tag--lang { background: var(--lang-bg); color: var(--lang-fg); }
+
+.dept-card h3 {
+  font-family: var(--font-serif);
+  font-size: 1.35rem;
+  color: var(--navy-900);
+}
+
+.dept-card p {
+  font-size: 0.94rem;
+  color: var(--text-body);
+  flex-grow: 1;
+}
+
+.dept-topics {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 2px;
+}
+
+.dept-topics li {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  background: var(--bg-subtle);
+  padding: 3px 8px;
+  border-radius: 4px;
+}
+
+.dept-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding-top: 14px;
+  border-top: 1px solid var(--border);
+  margin-top: 4px;
+}
+
+/* ===== Filter Toolbar (Lab Index Pages) ===== */
+.filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 16px 20px;
+  background: var(--bg-surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  margin-bottom: 28px;
+  box-shadow: var(--shadow-xs);
+}
+
+.filter-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.filter-pill {
+  background: var(--bg-subtle);
+  color: var(--text-body);
+  border: 1px solid transparent;
+  padding: 7px 14px;
+  border-radius: var(--radius-sm);
+  font-size: 0.86rem;
+  font-weight: 500;
+  font-family: var(--font-sans);
+  cursor: pointer;
+  transition: all 0.15s var(--ease);
+}
+
+.filter-pill:hover {
+  background: var(--navy-100);
+  color: var(--navy-900);
+}
+
+.filter-pill.active {
+  background: var(--navy-900);
+  color: #ffffff;
+}
+
+.search-box {
+  position: relative;
+  min-width: 240px;
+  flex: 1;
+  max-width: 320px;
+}
+
+.search-box svg {
+  position: absolute;
+  left: 11px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 16px;
+  height: 16px;
+  color: var(--text-muted);
+  pointer-events: none;
+}
+
+.search-box input {
+  width: 100%;
+  padding: 8px 12px 8px 34px;
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-sm);
+  font-size: 0.9rem;
+  font-family: var(--font-sans);
+  color: var(--text-primary);
+  background: var(--bg-page);
+}
+
+.search-box input:focus {
+  background: #ffffff;
+  border-color: var(--navy-700);
+  outline: none;
+}
+
+/* ===== Practical Cards Grid ===== */
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
+  gap: 20px;
+}
+
+.lab-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 22px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  box-shadow: var(--shadow-xs);
+  transition: transform 0.18s var(--ease), box-shadow 0.18s var(--ease), border-color 0.18s var(--ease);
+}
+
+.lab-card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+  border-color: var(--border-strong);
+}
+
+.lab-card.is-hidden {
+  display: none;
+}
+
+.lab-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.lab-code {
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  letter-spacing: 0.03em;
+}
+
+.lab-card h3 {
+  font-family: var(--font-serif);
+  font-size: 1.15rem;
+  color: var(--navy-900);
+}
+
+html[lang="gu"] .lab-card h3 {
+  font-family: "Noto Sans Gujarati", var(--font-sans);
+}
+
+.lab-card p {
+  font-size: 0.9rem;
+  color: var(--text-body);
+  flex-grow: 1;
+}
+
+.lab-card-meta {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  padding-top: 8px;
+  border-top: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: 6px;
+}
+
+.lab-card-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--navy-700);
+}
+
+.lab-card-link:hover {
+  color: var(--navy-900);
+  text-decoration: underline;
+}
+
+.empty-state {
+  display: none;
+  text-align: center;
+  padding: 48px 24px;
+  background: var(--bg-surface);
+  border: 1px dashed var(--border-strong);
+  border-radius: var(--radius-md);
+  color: var(--text-muted);
+}
+
+.empty-state.visible {
+  display: block;
+}
+
+/* ===== Methodology Steps (Homepage & About) ===== */
+.method-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.method-step {
+  background: var(--bg-page);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 22px;
+}
+
+.method-num {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--navy-700);
+  margin-bottom: 10px;
+}
+
+.method-step h3 {
+  font-size: 1rem;
+  margin-bottom: 6px;
+}
+
+.method-step p {
+  font-size: 0.88rem;
+  color: var(--text-muted);
+}
+
+/* ===== About / Attribution Split ===== */
+.split-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr);
+  gap: 40px;
+  align-items: start;
+}
+
+.info-panel {
+  background: var(--bg-surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 28px;
+  box-shadow: var(--shadow-xs);
+}
+
+.info-panel h3 {
+  font-family: var(--font-serif);
+  font-size: 1.2rem;
+  color: var(--navy-900);
+  margin-bottom: 14px;
+}
+
+.kv-list {
+  list-style: none;
+  display: grid;
+  gap: 12px;
+}
+
+.kv-list li {
+  display: grid;
+  grid-template-columns: 125px 1fr;
+  gap: 12px;
+  font-size: 0.9rem;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--border);
+}
+
+.kv-list li:last-child {
+  padding-bottom: 0;
+  border-bottom: none;
+}
+
+.kv-label {
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+/* ===== Experiment / Lab Manual Page Layout ===== */
+.lab-header {
+  background: var(--bg-surface);
+  border-bottom: 1px solid var(--border);
+  padding: 36px 0 32px;
+}
+
+.lab-header-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.lab-header h1 {
+  font-size: clamp(1.75rem, 2.8vw, 2.3rem);
+  letter-spacing: -0.02em;
+  color: var(--navy-900);
+  margin-bottom: 10px;
+}
+
+.lab-subtitle {
+  font-size: 1.02rem;
+  color: var(--text-muted);
+  max-width: 780px;
+  margin-bottom: 20px;
+}
+
+.lab-header-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.lab-layout {
+  display: grid;
+  grid-template-columns: 230px minmax(0, 1fr);
+  gap: 36px;
+  padding: 36px 0 64px;
+  align-items: start;
+}
+
+.lab-toc {
+  position: sticky;
+  top: calc(var(--nav-height) + 24px);
+  background: var(--bg-surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 18px 16px;
+}
+
+.lab-toc-title {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  margin-bottom: 10px;
+  padding: 0 8px;
+}
+
+.lab-toc ul {
+  list-style: none;
+  display: grid;
+  gap: 2px;
+}
+
+.lab-toc a {
+  display: block;
+  padding: 6px 8px;
+  font-size: 0.86rem;
+  color: var(--text-body);
+  border-radius: 5px;
+  border-left: 2px solid transparent;
+}
+
+.lab-toc a:hover {
+  background: var(--bg-subtle);
+  color: var(--navy-900);
+}
+
+.lab-toc a.active {
+  background: var(--navy-50);
+  color: var(--navy-900);
+  font-weight: 600;
+  border-left-color: var(--navy-700);
+}
+
+/* Lab Manual Article */
+.lab-manual {
+  background: var(--bg-surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 36px 40px;
+  box-shadow: var(--shadow-xs);
+}
+
+.manual-section {
+  padding: 24px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.manual-section:first-child {
+  padding-top: 0;
+}
+
+.manual-section:last-child {
+  padding-bottom: 0;
+  border-bottom: none;
+}
+
+.manual-section h2 {
+  font-family: var(--font-serif);
+  font-size: 1.32rem;
+  color: var(--navy-900);
+  margin-bottom: 12px;
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+}
+
+html[lang="gu"] .manual-section h2 {
+  font-family: "Noto Sans Gujarati", var(--font-sans);
+}
+
+.sec-num {
+  font-family: var(--font-mono);
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: var(--navy-700);
+}
+
+.manual-section p + p {
+  margin-top: 10px;
+}
+
+.manual-section ul,
+.manual-section ol {
+  margin: 10px 0 0 22px;
+  display: grid;
+  gap: 7px;
+}
+
+.manual-section li {
+  color: var(--text-body);
+}
+
+.callout {
+  background: var(--navy-50);
+  border: 1px solid var(--navy-100);
+  border-radius: var(--radius-sm);
+  padding: 16px 18px;
+  margin-top: 14px;
+  font-size: 0.94rem;
+}
+
+.callout--safety {
+  background: #fffbeb;
+  border-color: #fde68a;
+  color: #78350f;
+}
+
+.callout strong {
+  color: var(--text-primary);
+}
+
+.callout--safety strong {
+  color: #78350f;
+}
+
+.formula-box {
+  background: var(--bg-subtle);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 14px 18px;
+  margin-top: 14px;
+  font-family: var(--font-mono);
+  font-size: 0.95rem;
+  color: var(--navy-900);
+  text-align: center;
+}
+
+/* Simulation Embed Container */
+.sim-wrapper {
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  background: #0f172a;
+  margin-top: 14px;
+}
+
+.sim-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 10px 14px;
+  background: var(--bg-subtle);
+  border-bottom: 1px solid var(--border);
+  font-size: 0.82rem;
+  color: var(--text-muted);
+}
+
+.sim-toolbar-actions {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.sim-frame-box {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  min-height: 440px;
+  background: #ffffff;
+}
+
+.sim-frame-box iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.sim-caption {
+  font-size: 0.84rem;
+  color: var(--text-muted);
+  margin-top: 10px;
+}
+
+/* Observation Table */
+.table-wrap {
+  overflow-x: auto;
+  margin-top: 14px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+}
+
+.obs-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+  text-align: left;
+}
+
+.obs-table thead {
+  background: var(--navy-900);
+  color: #ffffff;
+}
+
+.obs-table th,
+.obs-table td {
+  padding: 11px 14px;
+  border-bottom: 1px solid var(--border);
+  border-right: 1px solid var(--border);
+  vertical-align: top;
+}
+
+.obs-table th:last-child,
+.obs-table td:last-child {
+  border-right: none;
+}
+
+.obs-table tbody tr:nth-child(even) {
+  background: var(--bg-page);
+}
+
+.obs-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+/* Viva / Self-Check Accordion */
+.viva-list {
+  display: grid;
+  gap: 10px;
+  margin-top: 14px;
+}
+
+.viva-item {
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  background: var(--bg-page);
+  padding: 12px 16px;
+}
+
+.viva-item summary {
+  font-weight: 600;
+  color: var(--text-primary);
+  cursor: pointer;
+  font-size: 0.94rem;
+}
+
+.viva-item[open] summary {
+  margin-bottom: 8px;
+  color: var(--navy-900);
+}
+
+.viva-item p {
+  font-size: 0.9rem;
+  color: var(--text-body);
+}
+
+/* Practical Pager (Prev / Next) */
+.lab-pager {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin-top: 28px;
+}
+
+.pager-link {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  padding: 16px 20px;
+  background: var(--bg-surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  color: var(--text-body);
+  transition: border-color 0.15s var(--ease), box-shadow 0.15s var(--ease);
+}
+
+.pager-link:hover {
+  border-color: var(--navy-700);
+  box-shadow: var(--shadow-sm);
+  color: var(--navy-900);
+}
+
+.pager-link--next {
+  text-align: right;
+}
+
+.pager-label {
+  font-size: 0.74rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--text-muted);
+}
+
+.pager-title {
+  font-family: var(--font-serif);
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--navy-900);
+}
+
+html[lang="gu"] .pager-title {
+  font-family: "Noto Sans Gujarati", var(--font-sans);
+}
+
+/* ===== Institutional Footer ===== */
+.site-footer {
+  margin-top: auto;
+  background: var(--navy-950);
+  color: #cbd5e1;
+  padding: 52px 0 28px;
+  font-size: 0.9rem;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.5fr) repeat(3, minmax(0, 1fr));
+  gap: 36px;
+  padding-bottom: 36px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.footer-brand {
+  color: #ffffff;
+  font-family: var(--font-serif);
+  font-size: 1.15rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.footer-desc {
+  color: #94a3b8;
+  font-size: 0.88rem;
+  max-width: 340px;
+  line-height: 1.6;
+}
+
+.footer-col h4 {
+  color: #ffffff;
+  font-size: 0.82rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin-bottom: 14px;
+}
+
+.footer-col ul {
+  list-style: none;
+  display: grid;
+  gap: 8px;
+}
+
+.footer-col a {
+  color: #cbd5e1;
+  font-size: 0.88rem;
+}
+
+.footer-col a:hover {
+  color: #ffffff;
+  text-decoration: underline;
+}
+
+.footer-bottom {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding-top: 22px;
+  font-size: 0.82rem;
+  color: #94a3b8;
+}
+
+.footer-bottom a {
+  color: #cbd5e1;
+  text-decoration: underline;
+}
+
+/* ===== Utility ===== */
+.mt-1 { margin-top: 8px; }
+.mt-2 { margin-top: 16px; }
+.mt-3 { margin-top: 24px; }
+.mt-4 { margin-top: 32px; }
+.text-muted { color: var(--text-muted); }
+
+/* ===== Responsive ===== */
+@media (max-width: 980px) {
+  .hero-grid,
+  .split-grid {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .dept-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .method-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .lab-layout {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .lab-toc {
+    position: static;
+  }
+
+  .lab-toc ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+
+  .lab-toc a {
+    border-left: none;
+    background: var(--bg-subtle);
+  }
+}
+
+@media (max-width: 720px) {
+  .nav-toggle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: var(--nav-height);
+    left: 0;
+    right: 0;
+    background: var(--bg-surface);
+    border-bottom: 1px solid var(--border);
+    flex-direction: column;
+    align-items: stretch;
+    padding: 12px 24px 20px;
+    box-shadow: var(--shadow-md);
+  }
+
+  .nav-links.open {
+    display: flex;
+  }
+
+  .nav-links a {
+    padding: 11px 12px;
+  }
+
+  .nav-lang {
+    justify-content: center;
+    margin-top: 8px;
+  }
+
+  .hero {
+    padding: 48px 0 44px;
+  }
+
+  .section {
+    padding: 44px 0;
+  }
+
+  .dept-grid,
+  .method-grid,
+  .footer-grid,
+  .lab-pager {
+    grid-template-columns: 1fr;
+  }
+
+  .pager-link--next {
+    text-align: left;
+  }
+
+  .lab-manual {
+    padding: 24px 20px;
+  }
+
+  .sim-frame-box {
+    aspect-ratio: 4 / 3;
+    min-height: 360px;
+  }
+
+  .kv-list li {
+    grid-template-columns: 1fr;
+    gap: 2px;
+  }
+}
+
+/* ===== Print Stylesheet (Academic Worksheet Mode) ===== */
+@media print {
+  .site-header,
+  .breadcrumb-bar,
+  .lab-toc,
+  .lab-header-actions,
+  .sim-toolbar,
+  .sim-wrapper,
+  .lab-pager,
+  .site-footer,
+  .filter-bar {
+    display: none !important;
+  }
+
+  body {
+    background: #ffffff;
+    color: #000000;
+    font-size: 11pt;
+  }
+
+  .lab-header {
+    padding: 0 0 16px;
+    border-bottom: 2px solid #000;
+  }
+
+  .lab-layout {
+    display: block;
+    padding: 16px 0;
+  }
+
+  .lab-manual {
+    border: none;
+    box-shadow: none;
+    padding: 0;
+  }
+
+  .manual-section {
+    page-break-inside: avoid;
+    padding: 12px 0;
+  }
+
+  .obs-table thead {
+    background: #e5e7eb !important;
+    color: #000000 !important;
+  }
+
+  .viva-item {
+    border: 1px solid #999;
+    background: #fff;
+  }
+}
