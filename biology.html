@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Biology Laboratory | Virtual Science Laboratory</title>
-  <meta name="description" content="Interactive virtual Biology practicals covering natural selection, neuron signal transmission, and gene expression for school students (Standards 9–10).">
+  <meta name="description" content="5 interactive virtual Biology practicals covering diffusion, greenhouse effect, natural selection, neuron signal transmission, and gene expression.">
   <meta name="author" content="Nikhil Patel — Virtual Science Laboratory">
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -37,6 +37,7 @@
       <nav aria-label="Primary navigation">
         <ul id="primary-nav" class="nav-links">
           <li><a href="index.html">Home</a></li>
+          <li><a href="standards.html">Standards</a></li>
           <li><a href="physics.html">Physics</a></li>
           <li><a href="chemistry.html">Chemistry</a></li>
           <li><a href="biology.html" class="active" aria-current="page">Biology</a></li>
@@ -61,7 +62,7 @@
           <div>
             <span class="section-eyebrow">Department of Biology</span>
             <h1>Biology Virtual Laboratory</h1>
-            <p>Structured virtual laboratory investigations across evolutionary biology, neurophysiology, and molecular genetics.</p>
+            <p>Structured virtual laboratory investigations across cellular transport, ecology, evolutionary biology, neurophysiology, and molecular genetics.</p>
           </div>
           
         </div>
@@ -72,9 +73,9 @@
       <div class="container">
         <div class="filter-bar" role="region" aria-label="Filter practicals">
           <div class="filter-pills">
-          <button type="button" class="filter-pill active" data-filter="all" aria-pressed="true">All Practicals (3)</button>
-          <button type="button" class="filter-pill" data-filter="evolution" aria-pressed="false">Evolution &amp; Adaptation</button>
-          <button type="button" class="filter-pill" data-filter="cell" aria-pressed="false">Physiology &amp; Molecular Biology</button>
+          <button type="button" class="filter-pill active" data-filter="all" aria-pressed="true">All Practicals (5)</button>
+          <button type="button" class="filter-pill" data-filter="cell" aria-pressed="false">Cells, Physiology &amp; Genetics</button>
+          <button type="button" class="filter-pill" data-filter="evolution" aria-pressed="false">Ecology &amp; Evolution</button>
           </div>
           <div class="search-box">
             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
@@ -83,7 +84,7 @@
           </div>
         </div>
 
-        <p class="text-muted" style="font-size:0.86rem;margin-bottom:18px;">Showing practicals: <strong data-visible-count>3</strong></p>
+        <p class="text-muted" style="font-size:0.86rem;margin-bottom:18px;">Showing practicals: <strong data-visible-count>5</strong></p>
 
         <div class="cards-grid">
         <article class="lab-card" data-topic="evolution">
@@ -131,6 +132,36 @@
             <a href="gene_expression.html" class="lab-card-link">Open Manual →</a>
           </div>
         </article>
+        <article class="lab-card" data-topic="cell">
+          <div class="lab-card-top">
+            <span class="lab-code">BIO-103</span>
+            <div style="display:flex;gap:6px;align-items:center">
+              <span class="tag tag--biology">Cells &amp; Transport</span>
+              
+            </div>
+          </div>
+          <h3><a href="diffusion_osmosis.html">Diffusion of Particles Across a Barrier</a></h3>
+          <p>Observe passive particle diffusion and test how temperature and mass affect movement speed.</p>
+          <div class="lab-card-meta">
+            <span>Std 6–9</span>
+            <a href="diffusion_osmosis.html" class="lab-card-link">Open Manual →</a>
+          </div>
+        </article>
+        <article class="lab-card" data-topic="evolution">
+          <div class="lab-card-top">
+            <span class="lab-code">BIO-202</span>
+            <div style="display:flex;gap:6px;align-items:center">
+              <span class="tag tag--biology">Ecology &amp; Environment</span>
+              
+            </div>
+          </div>
+          <h3><a href="greenhouse_effect.html">Greenhouse Effect &amp; Atmospheric Balance</a></h3>
+          <p>Investigate sunlight, infrared heat trapping, and atmospheric greenhouse gas concentrations.</p>
+          <div class="lab-card-meta">
+            <span>Std 7–10</span>
+            <a href="greenhouse_effect.html" class="lab-card-link">Open Manual →</a>
+          </div>
+        </article>
         </div>
 
         <div class="empty-state" role="status" aria-live="polite">
@@ -159,10 +190,10 @@
         <div class="footer-col">
           <h4>Academic</h4>
           <ul>
+            <li><a href="standards.html">Standards 6–10 Index</a></li>
             <li><a href="about.html">About & Curriculum</a></li>
             <li><a href="about.html#methodology">Lab Report Format</a></li>
             <li><a href="about.html#attribution">PhET Attribution</a></li>
-            <li><a href="https://phet.colorado.edu/" target="_blank" rel="noopener noreferrer">PhET Simulations ↗</a></li>
           </ul>
         </div>
         <div class="footer-col">

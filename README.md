@@ -12,20 +12,18 @@ virtual-science-lab/
 │   ├── css/style.css           # Unified academic design system & print worksheet styles
 │   ├── js/main.js              # Navigation toggle, search/filter, TOC scroll-spy, fullscreen, print
 │   └── favicon.svg             # Vector laboratory crest icon
-├── index.html                  # Institutional homepage & department overview
+├── index.html                  # Institutional homepage (Standards 6–10, departments, methodology)
+├── standards.html              # Complete Standards 6–10 curriculum matrix (Physics, Chemistry, Biology)
+├── std6.html .. std10.html     # Dedicated standard-wise lab hubs grouped by Physics, Chemistry & Biology
 ├── about.html                  # Mission, lab manual methodology, curriculum & PhET attribution
-├── physics.html                # Physics Lab index (English — 11 practicals)
+├── physics.html                # Physics Lab index (English — 13 practicals)
 ├── physics_gu.html             # Physics Lab index (Gujarati — 11 practicals)
-├── chemistry.html              # Chemistry Lab index (4 practicals)
-├── biology.html                # Biology Lab index (3 practicals)
-├── [Physics EN practicals]     # light.html, reflection.html, refraction.html, newton_disc.html,
-│                               # archimedes_mirror.html, conductors_insulators.html, electromagnet.html,
-│                               # magnetic_effect.html, electric_bell.html, railway_signal.html, heat_transfer.html
-├── [Physics GU practicals]     # light_gu.html, mirror_water_gu.html, refraction_gu.html, newton_disc_gu.html,
-│                               # archimedes_mirror_gu.html, conductors_insulators_gu.html, electromagnet_gu.html,
-│                               # magnetic_effect_gu.html, electric_bell_gu.html, railway_signal_gu.html, heat_transfer_gu.html
-├── [Chemistry practicals]      # acid_base.html, ph_scale.html, states_of_matter.html, balancing_equations.html
-├── [Biology practicals]        # natural_selection.html, neuron.html, gene_expression.html
+├── chemistry.html              # Chemistry Lab index (6 practicals)
+├── biology.html                # Biology Lab index (5 practicals)
+├── [Physics EN practicals]     # 13 manuals (Optics, Electricity & Magnetism, Thermal, Motion & Time)
+├── [Physics GU practicals]     # 11 manuals (full bilingual parity for core Physics practicals)
+├── [Chemistry practicals]      # 6 manuals (Acids/Bases, pH, Solutions, States, Atom, Equations)
+├── [Biology practicals]        # 5 manuals (Diffusion, Greenhouse Effect, Natural Selection, Neuron, Gene)
 └── style.css                   # Backwards-compatibility shim importing assets/css/style.css
 ```
 

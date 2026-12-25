@@ -55,6 +55,10 @@
       if (emptyState) {
         emptyState.classList.toggle('visible', visible === 0);
       }
+      document.querySelectorAll('.subject-group').forEach((group) => {
+        const visibleInGroup = group.querySelectorAll('.lab-card:not(.is-hidden)').length;
+        group.classList.toggle('is-hidden', visibleInGroup === 0);
+      });
       if (countEl) {
         countEl.textContent = String(visible);
       }
