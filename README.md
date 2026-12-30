@@ -1,53 +1,27 @@
-# Virtual Science Laboratory
+# Virtual Science Laboratory (Bilingual — English & ગુજરાતી)
 
-An open, bilingual educational web portal providing structured virtual science practicals for school students (**Standards 6–10**, aligned with **NCERT** and **GSEB** curricula).
+An open, bilingual educational web portal with **35 textbook-aligned virtual science practicals** available in **both English and Gujarati** (**70 practical manual pages + 16 portal/standard hubs = 86 HTML pages**), mapped directly to the official **GSEB / NCERT Standard 6–10** science textbook PDFs.
 
 Live site: https://nikhilpatel9725-cyber.github.io/virtual-science-lab/
 
-## Project Structure
+## Textbook Alignment (Standards 6–10)
+- **Std 6:** `6-વિજ્ઞાન (કુતૂહલ)` — 10 linked practicals (Physics 5, Chemistry 3, Biology 2)
+- **Std 7:** `7-વિજ્ઞાન` — 15 linked practicals (Physics 10, Chemistry 3, Biology 2)
+- **Std 8:** `8-વિજ્ઞાન` — 10 linked practicals (Physics 7, Chemistry 2, Biology 1)
+- **Std 9:** `9-વિજ્ઞાન` — 12 linked practicals (Physics 4, Chemistry 6, Biology 2)
+- **Std 10:** `10-વિજ્ઞાન` — 20 linked practicals (Physics 12, Chemistry 4, Biology 4)
 
-```text
-virtual-science-lab/
-├── assets/
-│   ├── css/style.css           # Unified academic design system & print worksheet styles
-│   ├── js/main.js              # Navigation toggle, search/filter, TOC scroll-spy, fullscreen, print
-│   └── favicon.svg             # Vector laboratory crest icon
-├── index.html                  # Institutional homepage (Standards 6–10, departments, methodology)
-├── standards.html              # Complete Standards 6–10 curriculum matrix (Physics, Chemistry, Biology)
-├── std6.html .. std10.html     # Dedicated standard-wise lab hubs grouped by Physics, Chemistry & Biology
-├── about.html                  # Mission, lab manual methodology, curriculum & PhET attribution
-├── physics.html                # Physics Lab index (English — 13 practicals)
-├── physics_gu.html             # Physics Lab index (Gujarati — 11 practicals)
-├── chemistry.html              # Chemistry Lab index (6 practicals)
-├── biology.html                # Biology Lab index (5 practicals)
-├── [Physics EN practicals]     # 13 manuals (Optics, Electricity & Magnetism, Thermal, Motion & Time)
-├── [Physics GU practicals]     # 11 manuals (full bilingual parity for core Physics practicals)
-├── [Chemistry practicals]      # 6 manuals (Acids/Bases, pH, Solutions, States, Atom, Equations)
-├── [Biology practicals]        # 5 manuals (Diffusion, Greenhouse Effect, Natural Selection, Neuron, Gene)
-└── style.css                   # Backwards-compatibility shim importing assets/css/style.css
-```
-
-## Academic Standardisation
-
-Every practical manual page follows a consistent 10-section academic format:
-1. Aim / Objective
-2. Learning Outcomes
-3. Apparatus & Requirements
-4. Theory & Scientific Principle (with formula callouts)
-5. Procedure
-6. Interactive Virtual Simulation (PhET HTML5 with fullscreen & direct link controls)
-7. Observation Table
-8. Result & Conclusion
-9. Safety Precautions
-10. Viva-Voce & Self-Check Questions (collapsible answers)
-
-All practical manuals also include a print stylesheet (`@media print`) so teachers and students can print clean lab worksheets directly from the browser.
+## Bilingual Pages
+- Homepages: `index.html` ↔ `index_gu.html`
+- Standards 6–10 Matrix: `standards.html` ↔ `standards_gu.html`
+- Individual Standards: `std6.html`–`std10.html` ↔ `std6_gu.html`–`std10_gu.html`
+- Physics Lab (21 each): `physics.html` ↔ `physics_gu.html`
+- Chemistry Lab (9 each): `chemistry.html` ↔ `chemistry_gu.html`
+- Biology Lab (5 each): `biology.html` ↔ `biology_gu.html`
+- About & Attribution: `about.html` ↔ `about_gu.html`
 
 ## Attribution
-
-Interactive simulations are provided by [PhET Interactive Simulations](https://phet.colorado.edu/), University of Colorado Boulder, licensed under CC-BY 4.0.
+Simulations powered by [PhET Interactive Simulations](https://phet.colorado.edu/), University of Colorado Boulder (CC-BY 4.0).
 
 ## Contact
-
-**Nikhil Patel** — Gujarat, India  
-Email: nikhilpatel.9725@gmail.com
+**Nikhil Patel** — Gujarat, India (`nikhilpatel.9725@gmail.com`)
